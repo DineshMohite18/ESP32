@@ -27,6 +27,12 @@ This project demonstrates Bluetooth communication, GPIO control and character-ba
 - Arduino IDE 1.8.19
 - ESP32 Board Package
 - Serial Bluetooth Terminal Android Application
+- 
+## Android Application Used
+
+**Serial Bluetooth Terminal (by Kai Morich)**
+
+Used to connect the Android phone to ESP32 via Bluetooth and send commands (`R`, `G`, `Y`, `1`, `0`) to control the LEDs wirelessly.
 
 ## Library Used
 
