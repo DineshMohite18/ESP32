@@ -27,7 +27,7 @@ This project demonstrates Bluetooth communication, GPIO control and character-ba
 - Arduino IDE 1.8.19
 - ESP32 Board Package
 - Serial Bluetooth Terminal Android Application
-- 
+
 ## Android Application Used
 
 **Serial Bluetooth Terminal (by Kai Morich)**
