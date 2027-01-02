@@ -70,11 +70,11 @@ The ESP32 appeared in the connected-device list as `esp32-304534`.
 
 ### 1. Arduino IDE – Serial Monitor
 
-![WiFi Serial Monitor](images/wifi_serial_monitor.png)
+![WiFi Serial Monitor](wifi_serial_monitor.png)
 
 ### 2. Mobile Hotspot – Connected Devices
 
-![ESP32 Connected to Hotspot](images/wifi_hotspot_connected.png)
+![ESP32 Connected to Hotspot](wifi_hotspot_connected.jpeg)
 
 ## Concepts Learned
 
