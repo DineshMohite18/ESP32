@@ -90,7 +90,6 @@ For each detected network, the Serial Monitor displayed:
 ### Arduino IDE – Wi-Fi Scanner Output
 
 ![ESP32 WiFi Scanner Output](images/wifi_scanner_output.webp)
-
 ## Concepts Learned
 
 - ESP32 Wi-Fi Station Mode.
