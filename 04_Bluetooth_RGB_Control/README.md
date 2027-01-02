@@ -1,4 +1,4 @@
-# Project 04: Bluetooth Controlled RGB LED using ESP32
+# Project 04: Bluetooth Controlled LED using ESP32
 
 ## Overview
 
@@ -6,9 +6,9 @@ In this project, I implemented wireless LED control using the ESP32 DEVKIT V1 an
 
 An Android smartphone communicates with the ESP32 through Bluetooth using the Serial Bluetooth Terminal application.
 
-Based on the received commands, the ESP32 independently controls Red, Green and Yellow LEDs.
+Based on the received commands, the ESP32 independently controls three LEDs: Red, Green and Yellow.
 
-This project demonstrates wireless communication, GPIO control and character-based command processing using Embedded C/C++.
+This project demonstrates Bluetooth communication, GPIO control and character-based command processing using Embedded C/C++.
 
 ## Hardware Requirements
 
@@ -34,9 +34,9 @@ This project demonstrates wireless communication, GPIO control and character-bas
 #include "BluetoothSerial.h"
 ```
 
-The BluetoothSerial library enables Bluetooth Classic Serial Port Profile (SPP) communication between the ESP32 and compatible devices.
+The BluetoothSerial library enables Bluetooth Classic Serial Port Profile (SPP) communication between ESP32 and compatible devices.
 
-## Pin Configuration
+## Circuit Connections
 
 | Component | ESP32 GPIO |
 |---|---|
@@ -47,7 +47,7 @@ The BluetoothSerial library enables Bluetooth Classic Serial Port Profile (SPP) 
 
 Each LED is connected through an individual current-limiting resistor.
 
-## Bluetooth Device Configuration
+## Bluetooth Configuration
 
 | Parameter | Details |
 |---|---|
@@ -55,6 +55,7 @@ Each LED is connected through an individual current-limiting resistor.
 | Communication | Bluetooth Classic |
 | Protocol | Serial Port Profile (SPP) |
 | Mobile Application | Serial Bluetooth Terminal |
+| Serial Baud Rate | 115200 |
 
 ## Bluetooth Commands
 
@@ -68,14 +69,14 @@ Each LED is connected through an individual current-limiting resistor.
 
 ## Working Principle
 
-1. Initialize Serial Communication at 115200 baud.
+1. Initialize serial communication at 115200 baud.
 2. Configure GPIO 12, GPIO 13 and GPIO 14 as output pins.
 3. Initialize Bluetooth using BluetoothSerial.
 4. Set the Bluetooth device name to ESP32-BT.
 5. Connect an Android smartphone using Bluetooth Classic.
 6. Receive commands through the Bluetooth serial interface.
 7. Read the received character using myBT.read().
-8. Use switch-case statements to identify the received command.
+8. Identify the command using switch-case statements.
 9. Control the corresponding LED using digitalWrite().
 10. Monitor Bluetooth client connection status using myBT.hasClient().
 
@@ -85,7 +86,7 @@ Each LED is connected through an individual current-limiting resistor.
 |---|---|
 | BluetoothSerial | Creates Bluetooth serial object |
 | myBT.begin() | Starts Bluetooth |
-| myBT.available() | Checks whether data is available |
+| myBT.available() | Checks received data availability |
 | myBT.read() | Reads received character |
 | myBT.hasClient() | Checks Bluetooth client connection |
 | pinMode() | Configures GPIO direction |
@@ -102,23 +103,27 @@ All five commands were tested successfully.
 
 ### 1. All LEDs OFF
 
-![All LEDs OFF](images/hardware_all_off.webp)
+![All LEDs OFF](<images/ALL OFF - 0.jpeg>)
 
 ### 2. All LEDs ON
 
-![All LEDs ON](images/hardware_all_on.webp)
+![All LEDs ON](<images/ALL ON - 1.jpeg>)
 
 ### 3. Red LED ON
 
-![Red LED ON](images/red_led_on.webp)
+![Red LED ON](<images/RED LED.jpeg>)
 
 ### 4. Green LED ON
 
-![Green LED ON](images/green_led_on.webp)
+![Green LED ON](<images/GREEN LED.jpeg>)
 
 ### 5. Yellow LED ON
 
-![Yellow LED ON](images/yellow_led_on.webp)
+![Yellow LED ON](<images/YELLOW LED.jpeg>)
+
+### 6. Arduino IDE – Serial Monitor
+
+![Bluetooth Serial Monitor](<images/Serial monitor.png>)
 
 ## Concepts Learned
 
