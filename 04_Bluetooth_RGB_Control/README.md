@@ -34,7 +34,7 @@ This project demonstrates Bluetooth communication, GPIO control and character-ba
 #include "BluetoothSerial.h"
 ```
 
-The BluetoothSerial library enables Bluetooth Classic Serial Port Profile (SPP) communication between ESP32 and compatible devices.
+The BluetoothSerial library enables Bluetooth Classic Serial Port Profile (SPP) communication between the ESP32 and compatible devices.
 
 ## Circuit Connections
 
@@ -103,27 +103,27 @@ All five commands were tested successfully.
 
 ### 1. All LEDs OFF
 
-![All LEDs OFF](<images/ALL OFF - 0.jpeg>)
+![All LEDs OFF](<ALL OFF - 0.jpeg>)
 
 ### 2. All LEDs ON
 
-![All LEDs ON](<images/ALL ON - 1.jpeg>)
+![All LEDs ON](<ALL ON - 1.jpeg>)
 
 ### 3. Red LED ON
 
-![Red LED ON](<images/RED LED.jpeg>)
+![Red LED ON](<RED LED.jpeg>)
 
 ### 4. Green LED ON
 
-![Green LED ON](<images/GREEN LED.jpeg>)
+![Green LED ON](<GREEN LED.jpeg>)
 
 ### 5. Yellow LED ON
 
-![Yellow LED ON](<images/YELLOW LED.jpeg>)
+![Yellow LED ON](<YELLOW LED.jpeg>)
 
 ### 6. Arduino IDE – Serial Monitor
 
-![Bluetooth Serial Monitor](<images/Serial monitor.png>)
+![Bluetooth Serial Monitor](<Serial monitor .png>)
 
 ## Concepts Learned
 
@@ -131,7 +131,7 @@ All five commands were tested successfully.
 - Serial Port Profile (SPP).
 - BluetoothSerial library.
 - Wireless communication between smartphone and ESP32.
-- GPIO input/output configuration.
+- GPIO output configuration.
 - Digital output control.
 - switch-case statements.
 - Character-based command processing.
